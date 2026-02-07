@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1770492481619",
+    "title": "NYT > Top Stories",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "description": "",
+    "link": "https://www.nytimes.com"
+  },
+  {
+    "id": "1770492520092",
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "description": "Links for the intellectually curious, ranked by readers.",
+    "link": "https://news.ycombinator.com/"
+  },
+  {
+    "id": "1770492625025",
+    "title": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "link": "https://www.theverge.com"
+  }
+]

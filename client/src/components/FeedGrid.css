@@ -1,0 +1,25 @@
+.feed-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+    width: 100%;
+}
+
+.loading-state,
+.error-state,
+.empty-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    text-align: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.error-state {
+    color: var(--danger);
+}
